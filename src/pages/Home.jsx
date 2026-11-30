@@ -179,7 +179,7 @@ export default function Home() {
       </p>
 
       <a
-        href="https://calendly.com/mustarddigitalsolutions/30min?month=2026-05"
+        href="https://calendly.com/mustarddigitals/30min"
         target="_blank"
         rel="noopener noreferrer"
         className="btn-primary-modern growth-btn"
@@ -330,7 +330,7 @@ export default function Home() {
                 </div>
               ))}
                       <a
-        href="https://calendly.com/mustarddigitalsolutions/30min?month=2026-05"
+        href="https://calendly.com/mustarddigitals/30min"
         target="_blank"
         rel="noopener noreferrer"
         className="btn-primary-modern growth-btn"

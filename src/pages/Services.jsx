@@ -231,9 +231,12 @@ export default function Services() {
             <button className="btn btn-primary-modern btn-lg" onClick={() => navigate('/free-trial')}>
               Claim Free Trial <i className="fas fa-arrow-right"></i>
             </button>
-            <button className="btn btn-outline btn-lg" onClick={() => navigate('/contact')}
-              style={{ color: '#fff', borderColor: 'rgba(255,255,255,0.3)' }}>
-              <i className="fas fa-calendar"></i> Book a Discovery Call
+             <button
+              className="btn btn-outline-modern btn-lg"
+              onClick={() => window.open('https://calendly.com/mustarddigitals/30min', '_blank', 'noopener,noreferrer')}
+              style={{ color: '#fff', borderColor: 'rgba(255,255,255,0.3)' }}
+            >
+              <i className="fas fa-calendar-alt"></i> Book A Discovery Call
             </button>
           </div>
         </div>

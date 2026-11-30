@@ -217,7 +217,7 @@ export const CASE_STUDIES = [
     ],
     screenshot: terra_full,
     screenshotAlt: 'TERRA Collection web and social media management content design by Mustard Digitals',
-    links: [],
+    links: [ { label: 'View TERRA Collection', url: 'https://www.terratvl.com/the-collection', icon: 'external' }],
   },
 ];
 
